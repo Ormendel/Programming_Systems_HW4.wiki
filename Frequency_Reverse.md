@@ -4,7 +4,9 @@ frequency's reverse function - reads a text file from the user and returns the w
 For example for "a,!bcds,b,a" the function will return output:
 
 bcds 1
+
 b 1
+
 a 1
 
 `The function ignores from each character that is not between A-Z or a-z`
