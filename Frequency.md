@@ -4,7 +4,9 @@ frequency function - reads a text file from the user and returns the words in th
 For example for "a,!bcds,b,a" the function will return output:
 
 a 2
+
 b 1
+
 bcds 1
 
 `The function ignores from each character that is not between A-Z or a-z`
